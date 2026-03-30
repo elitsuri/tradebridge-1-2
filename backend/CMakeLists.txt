@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(TradeBridge_1)
+set(CMAKE_CXX_STANDARD 17)
+find_package(SQLite3 REQUIRED)
+add_executable(TradeBridge_1 main.cpp)
+include_directories(${SQLite3_INCLUDE_DIRS})
+target_link_libraries(TradeBridge_1 ${SQLite3_LIBRARIES})
